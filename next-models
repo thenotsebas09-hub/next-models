@@ -1,0 +1,188 @@
+export default function AdultModelingAgency() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans overflow-hidden">
+      {/* Hero */}
+      <section className="relative min-h-screen flex items-center justify-center px-6 text-center">
+        <div className="absolute inset-0 bg-gradient-to-br from-black via-zinc-950 to-zinc-900" />
+
+        <div className="relative z-10 max-w-5xl">
+          <p className="uppercase tracking-[0.5em] text-zinc-500 text-sm mb-6">
+            Premium Modeling Agency
+          </p>
+
+          <h1 className="text-6xl md:text-8xl font-black leading-none mb-8">
+            NEXT
+            <span className="block text-zinc-500">MODELS</span>
+          </h1>
+
+          <p className="text-zinc-300 text-lg md:text-2xl max-w-3xl mx-auto leading-relaxed mb-10">
+            Plataforma moderna para hombres y mujeres interesados en el mundo
+            del modelaje para contenido exclusivo y creación digital.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-5">
+            <button className="px-8 py-4 rounded-2xl bg-white text-black font-semibold hover:scale-105 transition-transform">
+              Aplicar Ahora
+            </button>
+
+            <button className="px-8 py-4 rounded-2xl border border-zinc-700 hover:bg-zinc-900 transition-colors">
+              Ver Requisitos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-24 px-6 md:px-16 border-t border-zinc-900">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+          <div>
+            <p className="uppercase tracking-[0.4em] text-zinc-500 text-sm mb-4">
+              Sobre Nosotros
+            </p>
+
+            <h2 className="text-5xl font-bold mb-8 leading-tight">
+              Elegancia, presencia y branding personal.
+            </h2>
+
+            <p className="text-zinc-400 text-lg leading-relaxed">
+              Ayudamos a nuevos talentos a construir una imagen profesional,
+              desarrollar su presencia digital y conectar con oportunidades en
+              la industria del contenido premium.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-5">
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+              <h3 className="text-4xl font-bold mb-2">500+</h3>
+              <p className="text-zinc-400">Modelos registrados</p>
+            </div>
+
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+              <h3 className="text-4xl font-bold mb-2">24/7</h3>
+              <p className="text-zinc-400">Soporte creativo</p>
+            </div>
+
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+              <h3 className="text-4xl font-bold mb-2">Global</h3>
+              <p className="text-zinc-400">Alcance internacional</p>
+            </div>
+
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+              <h3 className="text-4xl font-bold mb-2">18+</h3>
+              <p className="text-zinc-400">Solo adultos</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Categories */}
+      <section className="py-24 px-6 md:px-16 border-t border-zinc-900">
+        <div className="max-w-6xl mx-auto">
+          <div className="mb-16 text-center">
+            <p className="uppercase tracking-[0.4em] text-zinc-500 text-sm mb-4">
+              Oportunidades
+            </p>
+
+            <h2 className="text-5xl font-bold">
+              Áreas de crecimiento
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden hover:-translate-y-2 transition-transform">
+              <div className="h-56 bg-gradient-to-br from-zinc-700 to-black" />
+
+              <div className="p-8">
+                <h3 className="text-2xl font-semibold mb-4">
+                  Branding Personal
+                </h3>
+
+                <p className="text-zinc-400 leading-relaxed">
+                  Construcción de imagen, estilo visual y crecimiento de marca.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden hover:-translate-y-2 transition-transform">
+              <div className="h-56 bg-gradient-to-br from-zinc-600 to-black" />
+
+              <div className="p-8">
+                <h3 className="text-2xl font-semibold mb-4">
+                  Producción Premium
+                </h3>
+
+                <p className="text-zinc-400 leading-relaxed">
+                  Sesiones profesionales para plataformas exclusivas.
+                </p>
+              </div>
+            </div>
+
+            <div className="bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden hover:-translate-y-2 transition-transform">
+              <div className="h-56 bg-gradient-to-br from-zinc-800 to-black" />
+
+              <div className="p-8">
+                <h3 className="text-2xl font-semibold mb-4">
+                  Creación de Contenido
+                </h3>
+
+                <p className="text-zinc-400 leading-relaxed">
+                  Estrategias para monetización y crecimiento digital.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Form */}
+      <section className="py-24 px-6 md:px-16 border-t border-zinc-900">
+        <div className="max-w-4xl mx-auto bg-zinc-950 border border-zinc-800 rounded-[40px] p-10 md:p-16">
+          <div className="text-center mb-10">
+            <p className="uppercase tracking-[0.4em] text-zinc-500 text-sm mb-4">
+              Aplicación
+            </p>
+
+            <h2 className="text-5xl font-bold mb-6">
+              Únete a la agencia
+            </h2>
+
+            <p className="text-zinc-400 text-lg">
+              Completa el formulario y nuestro equipo revisará tu perfil.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <input
+              placeholder="Nombre"
+              className="bg-black border border-zinc-800 rounded-2xl px-5 py-4 outline-none"
+            />
+
+            <input
+              placeholder="Edad"
+              className="bg-black border border-zinc-800 rounded-2xl px-5 py-4 outline-none"
+            />
+
+            <input
+              placeholder="Instagram"
+              className="bg-black border border-zinc-800 rounded-2xl px-5 py-4 outline-none"
+            />
+
+            <input
+              placeholder="Ciudad"
+              className="bg-black border border-zinc-800 rounded-2xl px-5 py-4 outline-none"
+            />
+          </div>
+
+          <textarea
+            placeholder="Cuéntanos sobre ti"
+            className="w-full mt-6 bg-black border border-zinc-800 rounded-2xl px-5 py-4 h-40 outline-none resize-none"
+          />
+
+          <button className="w-full mt-8 bg-white text-black font-semibold py-5 rounded-2xl hover:scale-[1.01] transition-transform">
+            Enviar Aplicación
+          </button>
+        </div>
+      </section>
+    </div>
+  );
+}
